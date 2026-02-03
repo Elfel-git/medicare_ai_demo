@@ -1,0 +1,29 @@
+name: medicare_chatbot_noerror
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.0 <4.0.0' # <-- Rất quan trọng: Dùng Dart 3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_generative_ai: 0.4.7 # <-- Rất quan trọng: Thư viện AI bản mới
+  image_picker: ^1.0.7 # <-- Rất quan trọng: Thư viện chọn ảnh bản mới
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0 # (Hoặc phiên bản mới hơn)
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/mascot.png
+    - assets/background.png
+  
